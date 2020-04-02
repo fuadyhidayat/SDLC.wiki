@@ -1,3 +1,3 @@
-Ini sidebar
-Ini juga
+Ini sidebar  
+Ini juga  
 Ini apalagi
